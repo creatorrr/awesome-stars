@@ -570,7 +570,7 @@
 - [arangodb/arangodb](https://github.com/arangodb/arangodb) - 🥑 ArangoDB is a native multi-model database with flexible data models for documents, graphs, and key-values. Build high performance applications using a convenient SQL-like query language or JavaScrip
 - [marian-nmt/marian](https://github.com/marian-nmt/marian) - Fast Neural Machine Translation in C++
 - [flashlight/wav2letter](https://github.com/flashlight/wav2letter) - Facebook AI Research's Automatic Speech Recognition Toolkit
-- [bulletphysics/bullet3](https://github.com/bulletphysics/bullet3) - Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.
+- [bulletphysics/bullet4](https://github.com/bulletphysics/bullet4) - Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.
 - [CBaquero/delta-enabled-crdts](https://github.com/CBaquero/delta-enabled-crdts) - Reference implementations of state-based CRDTs that offer deltas for all mutations.
 - [grame-cncm/faust](https://github.com/grame-cncm/faust) - Functional programming language for signal processing and sound synthesis
 - [tomhrr/dale](https://github.com/tomhrr/dale) - Lisp-flavoured C
@@ -4051,7 +4051,6 @@
 - [RekGRpth/pg_task](https://github.com/RekGRpth/pg_task) - pg_task - job scheduler for PostgreSQL, Greenplum and Greengage: asynchronous background execution of SQL commands at user-defined time
 - [pgpartman/pg_partman](https://github.com/pgpartman/pg_partman) - Partition management extension for PostgreSQL
 - [xocolatl/periods](https://github.com/xocolatl/periods) - PERIODs and SYSTEM VERSIONING for PostgreSQL
-- [pgmq/pgmq](https://github.com/pgmq/pgmq) - A lightweight message queue. Like AWS SQS and RSMQ but on Postgres.
 - [cybertec-postgresql/pgfaceting](https://github.com/cybertec-postgresql/pgfaceting) - Faceted query acceleration for PostgreSQL using roaring bitmaps
 - [adjust/pg-currency](https://github.com/adjust/pg-currency) - 1 Byte Currency ISO type for PostgreSQL
 - [theory/pgtap](https://github.com/theory/pgtap) - PostgreSQL Unit Testing Suite
@@ -6291,7 +6290,7 @@
 - [epic-kitchens/VISOR-VIS](https://github.com/epic-kitchens/VISOR-VIS) - Visualisation of VISOR Segmentations with Annotations and Relations
 - [ufal/corefud-scorer](https://github.com/ufal/corefud-scorer) - Coreference and anaphora scorer for CorefUD data
 - [juntaoy/universal-anaphora-scorer](https://github.com/juntaoy/universal-anaphora-scorer) - The Universal Anaphora Scorer
-- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 6K websites
+- [soxoj/maigret](https://github.com/soxoj/maigret) - 🕵️‍♂️ Collect a dossier on a person by username from 30K websites
 - [beir-cellar/beir](https://github.com/beir-cellar/beir) - A Heterogeneous Benchmark for Information Retrieval. Easy to use, evaluate your models across 15+ diverse IR datasets.
 - [lkwq007/stablediffusion-infinity](https://github.com/lkwq007/stablediffusion-infinity) - Outpainting with Stable Diffusion on an infinite canvas
 - [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) - Stable Diffusion web UI
@@ -6800,11 +6799,11 @@
 - [axiros/pycond](https://github.com/axiros/pycond) - Lightweight condition parsing and building of evaluation expressions
 - [danyq/claspy](https://github.com/danyq/claspy) - a python constraint solver based on clasp
 - [EHilly/dreamnet](https://github.com/EHilly/dreamnet) - 
-- [talmago/spacy_ke](https://github.com/talmago/spacy_ke) - Keyword extraction with spaCy
+- [talmago/spacy-ke](https://github.com/talmago/spacy-ke) - Keyword extraction with spaCy
 - [crdoconnor/strictyaml](https://github.com/crdoconnor/strictyaml) - Type-safe YAML parser and validator.
 - [hitchdev/hitchstory](https://github.com/hitchdev/hitchstory) - Type-safe YAML integration tests. Tests that write your docs. Tests that rewrite themselves.
 - [MiuLab/HNLG](https://github.com/MiuLab/HNLG) - Natural Language Generation by Hierarchical Decoding with Linguistic Patterns (NAACL-HLT 2018), Investigating Linguistic Pattern Ordering in Hierarchical Natural Language Generation (SLT 2018)
-- [talmago/spacy_crfsuite](https://github.com/talmago/spacy_crfsuite) - sequence tagging with spaCy and crfsuite
+- [talmago/spacy-crfsuite](https://github.com/talmago/spacy-crfsuite) - sequence tagging with spaCy and crfsuite
 - [nikitakit/self-attentive-parser](https://github.com/nikitakit/self-attentive-parser) - High-accuracy NLP parser with models for 11 languages.
 - [tartiflette/tartiflette-asgi](https://github.com/tartiflette/tartiflette-asgi) - ASGI support for the Tartiflette GraphQL engine
 - [allenai/ruletaker](https://github.com/allenai/ruletaker) - 
@@ -7768,6 +7767,7 @@
 - [n0-computer/iroh](https://github.com/n0-computer/iroh) - IP addresses break, dial keys instead. A library that adds QUIC + NAT Traversal to your apps.
 - [justbuchanan/oasis](https://github.com/justbuchanan/oasis) - 3d-printed smart terrarium
 - [ChuckHend/pg_vectorize](https://github.com/ChuckHend/pg_vectorize) - Full-text and semantic search on any Postgres
+- [pgmq/pgmq](https://github.com/pgmq/pgmq) - A lightweight message queue. Like AWS SQS and RSMQ but on Postgres.
 - [browseros-ai/BrowserOS](https://github.com/browseros-ai/BrowserOS) - 🌐 The browser built for your agents!
 - [rorosen/zeekstd](https://github.com/rorosen/zeekstd) - Rust implementation of the Zstandard Seekable Format
 - [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) - 🧱 local and cloud microVM for AI agents
